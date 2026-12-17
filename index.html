@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROVIC L. MAISLIM | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- ================= NAVIGATION ================= -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#hero"><span class="brand-surname">MAISLIM</span><span class="brand-first">,ROVIC</span></a>
+      <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#interests">Interests &amp; Goals</a><a href="#projects">Projects &amp; Achievements</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></nav>
+      <button id="theme" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+        <svg class="theme-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.5 8.5 0 1 0 20.2 15.2Z"/></svg>
+        <svg class="theme-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <span class="theme-label">Dark mode</span>
+      </button>
+      <button id="menu" aria-label="Open menu">Menu</button>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section id="hero">
+    <div class="container hero">
+      <!-- Save your portrait in the images folder as profile.jpg -->
+      <div class="photo" role="img" aria-label="Portrait of Rovic L. Maislim"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Available for opportunities</p>
+        <h1>Hi, I'm <span>Rovic L. Maislim</span></h1>
+        <p class="role">Web Developer &amp; Designer</p>
+        <div class="hero-details">
+          <div>
+            <h2>Education</h2>
+            <p><strong>Bachelor of Science in Information Technology (BSIT)</strong><br><span class="muted">Northern Bukidnon State College</span></p>
+          </div>
+          <div>
+            <h2>Professional Development</h2>
+            <p class="muted">Continuously developing skills in video editing, graphic design, web design, and AI-assisted creative technologies through hands-on projects and independent learning.</p>
+          </div>
+        </div>
+        <a class="btn" href="images/Rovic_Maislim_CV.pdf" download="Rovic_Maislim_CV.pdf">Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ME ================= -->
+  <section id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <div class="card about">
+        <p>I am a Bachelor of Science in Information Technology graduate from Northern Bukidnon State College, with a passion for video editing, graphic design, and creative digital solutions.</p>
+        <p>I enjoy transforming ideas into meaningful visual content through creativity, technology, and continuous learning. I am also interested in exploring AI-powered tools to improve my creative workflow and develop innovative designs.</p>
+        <p>I believe that every project is an opportunity to learn, grow, and showcase my abilities. I strive to create quality work with dedication, creativity, and a willingness to improve.</p>
+        <div class="guiding-verse">
+          <h3>My Guiding Verse</h3>
+          <blockquote>“For I can do all things through Christ which strengtheneth me.”</blockquote>
+          <p class="muted">Philippians 4:13 (KJV)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MY SKILLS ================= -->
+  <section id="skills">
+    <div class="container">
+      <h2>My Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Frontend</h3>
+          <div class="skill"><div><span>HTML &amp; CSS</span><span>90%</span></div><div class="bar"><i style="width:90%"></i></div></div>
+          <div class="skill"><div><span>JavaScript</span><span>80%</span></div><div class="bar"><i style="width:80%"></i></div></div>
+          <div class="skill"><div><span>Bootstrap</span><span>75%</span></div><div class="bar"><i style="width:75%"></i></div></div>
+          <div class="skill"><div><span>React</span><span>65%</span></div><div class="bar"><i style="width:65%"></i></div></div>
+        </div>
+        <div class="card">
+          <h3>Backend</h3>
+          <div class="skill"><div><span>PHP</span><span>75%</span></div><div class="bar"><i style="width:75%"></i></div></div>
+          <div class="skill"><div><span>Python</span><span>70%</span></div><div class="bar"><i style="width:70%"></i></div></div>
+          <div class="skill"><div><span>Java</span><span>70%</span></div><div class="bar"><i style="width:70%"></i></div></div>
+          <div class="skill"><div><span>MySQL</span><span>80%</span></div><div class="bar"><i style="width:80%"></i></div></div>
+        </div>
+        <div class="card">
+          <h3>Tools &amp; Other</h3>
+          <div class="skill"><div><span>GitHub</span><span>75%</span></div><div class="bar"><i style="width:75%"></i></div></div>
+          <div class="skill"><div><span>VS Code</span><span>90%</span></div><div class="bar"><i style="width:90%"></i></div></div>
+          <div class="skill"><div><span>Figma</span><span>70%</span></div><div class="bar"><i style="width:70%"></i></div></div>
+          <div class="skill"><div><span>Technical Writing</span><span>80%</span></div><div class="bar"><i style="width:80%"></i></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PERSONAL INTERESTS & PROFESSIONAL GOALS ================= -->
+  <section id="interests">
+    <div class="container">
+      <h2>Personal Interests &amp; Professional Goals</h2>
+      <div class="card interests-card">
+        <p class="muted">I am passionate about technology, digital creativity, and continuous self-improvement. I enjoy exploring new tools, developing creative ideas, and learning skills that help me grow professionally.</p>
+        <h3>Areas of Interest</h3>
+        <ul class="interest-list">
+          <li>Video Editing &amp; Motion Graphics</li>
+          <li>Graphic Design &amp; Digital Branding</li>
+          <li>Artificial Intelligence &amp; Creative Tools</li>
+          <li>Web Design &amp; Development</li>
+          <li>Technology and Innovation</li>
+        </ul>
+        <div class="professional-goal">
+          <h3>Professional Goal</h3>
+          <p class="muted">To grow as a creative IT professional by applying my technical knowledge, creativity, and dedication to producing meaningful digital experiences and high-quality projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS & ACHIEVEMENTS ================= -->
+  <section id="projects" class="showcase-section">
+    <div class="container">
+      <h2>Projects &amp; Achievements</h2>
+      <p class="showcase-intro">Although I have not received formal awards or recognitions yet, I continue to develop my skills and gain practical experience through personal and academic projects. Every project represents an opportunity to learn, improve, and demonstrate my capabilities.</p>
+      <div class="project-grid">
+        <article class="card showcase-card">
+          <div class="project-art art-video" role="img" aria-label="Abstract video editing preview with timeline and play controls">
+            <span class="art-window"><span class="art-play" aria-hidden="true"></span><span class="art-caption">STORY IN MOTION</span></span>
+            <span class="timeline" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+          <div class="project-info"><span class="project-category">Video Editing</span><h3>Short-form Video Editing</h3><p class="muted">Short-form video editing and creative video content.</p></div>
+        </article>
+        <article class="card showcase-card">
+          <div class="project-art art-design" role="img" aria-label="Abstract email campaign and graphic design preview">
+            <span class="design-sheet"><i></i><b>MAKE<br>IT MATTER</b><small>CREATIVE CAMPAIGN</small><span class="design-orb"></span></span>
+          </div>
+          <div class="project-info"><span class="project-category">Graphic Design</span><h3>Email &amp; Digital Graphics</h3><p class="muted">Email campaign design and digital graphics.</p></div>
+        </article>
+        <article class="card showcase-card">
+          <div class="project-art art-ai" role="img" aria-label="Abstract AI-assisted creativity preview with connected idea nodes">
+            <span class="ai-orbit orbit-one"></span><span class="ai-orbit orbit-two"></span><span class="ai-core">AI</span><span class="ai-node node-one">IDEA</span><span class="ai-node node-two">CREATE</span><span class="ai-node node-three">REFINE</span>
+          </div>
+          <div class="project-info"><span class="project-category">Artificial Intelligence</span><h3>AI-assisted Creativity</h3><p class="muted">Exploring AI-powered tools to support creative workflows, generate ideas, and improve digital content.</p></div>
+        </article>
+        <article class="card showcase-card">
+          <div class="project-art art-web" role="img" aria-label="Abstract responsive website interface preview">
+            <span class="browser-frame"><span class="browser-bar"><i></i><i></i><i></i></span><span class="browser-content"><b>Ideas, made<br>for the web.</b><i></i><span class="browser-block"></span></span></span>
+          </div>
+          <div class="project-info"><span class="project-category">Web Development</span><h3>Responsive Web Interfaces</h3><p class="muted">Building and improving responsive website interfaces using modern web technologies.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATIONAL BACKGROUND ================= -->
+  <section id="education">
+    <div class="container">
+      <h2>Educational Background</h2>
+      <div class="grid">
+        <div class="card education-card">
+          <img class="education-logo" src="images/northern%20bukidnon%20state%20college.png" alt="Northern Bukidnon State College logo" loading="lazy">
+          <div class="education-copy">
+            <h3>BS Information Technology</h3>
+            <p class="where">Northern Bukidnon State College</p>
+            <p class="muted">2023 - Present</p>
+          </div>
+        </div>
+        <div class="card education-card">
+          <img class="education-logo" src="images/sapang%20dalaga%20national%20high%20school.png" alt="Sapang Dalaga National High School logo" loading="lazy">
+          <div class="education-copy">
+            <h3>Senior High School</h3>
+            <p class="where">Sapang Dalaga National High School</p>
+            <p class="muted">2021 - 2023</p>
+          </div>
+        </div>
+        <div class="card education-card">
+          <img class="education-logo" src="images/sapang%20dalaga%20national%20high%20school.png" alt="Sapang Dalaga National High School logo" loading="lazy">
+          <div class="education-copy">
+            <h3>Junior High School</h3>
+            <p class="where">Sapang Dalaga National High School</p>
+            <p class="muted">2017 - 2021</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section id="experience">
+    <div class="container">
+      <h2>Experience</h2>
+      <div class="grid">
+        <article class="card experience-card">
+          <h3>Video Editor &amp; Graphic Designer</h3>
+          <p class="where">Independent Creative Projects | 2026 – Present</p>
+          <p class="muted">Create engaging short-form videos and professional graphic designs for digital content. Use creative tools and AI-powered technologies to transform ideas into visually appealing outputs.</p>
+          <h4>Key Responsibilities</h4>
+          <ul>
+            <li>Edit short-form videos using CapCut.</li>
+            <li>Create graphic designs and email campaign materials.</li>
+            <li>Develop creative visual content using Photoshop and Canva.</li>
+            <li>Explore AI tools to enhance creativity and productivity.</li>
+          </ul>
+        </article>
+        <article class="card experience-card">
+          <h3>Freelance Web Developer</h3>
+          <p class="where">Personal &amp; Academic Projects</p>
+          <p class="muted">Develop and design responsive website interfaces through personal and academic projects, applying technical knowledge in web development and modern design practices.</p>
+          <h4>Key Responsibilities</h4>
+          <ul>
+            <li>Build website layouts using HTML, CSS, and JavaScript.</li>
+            <li>Design responsive interfaces for desktop and mobile devices.</li>
+            <li>Improve website usability and visual presentation.</li>
+            <li>Explore AI-assisted coding tools and modern web technologies.</li>
+          </ul>
+        </article>
+        <article class="card experience-card">
+          <h3>Independent Learning &amp; Development</h3>
+          <p class="where">Self-Directed Learning</p>
+          <p class="muted">Continuously strengthen technical and creative abilities through hands-on practice, personal projects, and exploration of emerging digital technologies.</p>
+          <h4>Key Focus Areas</h4>
+          <ul>
+            <li>Video Editing &amp; Motion Graphics</li>
+            <li>Graphic Design &amp; Digital Branding</li>
+            <li>Artificial Intelligence Tools</li>
+            <li>Web Design &amp; Development</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MY PORTFOLIO ================= -->
+  <section id="portfolio">
+    <div class="container">
+      <h2>My Portfolio</h2>
+      <p class="portfolio-intro muted">A selection of personal and academic work that reflects my interests in web development and digital creativity.</p>
+      <div class="grid portfolio-grid">
+        <article class="card project portfolio-project">
+          <div class="project-art art-web" role="img" aria-label="Abstract preview of a responsive personal website interface">
+            <span class="browser-frame"><span class="browser-bar"><i></i><i></i><i></i></span><span class="browser-content"><b>Ideas, made<br>for the web.</b><i></i><span class="browser-block"></span></span></span>
+          </div>
+          <span class="project-category">Web Development</span>
+          <h3>Personal Portfolio Website</h3>
+          <p class="muted">A responsive portfolio built with HTML, CSS, and JavaScript to present my background, skills, and creative work.</p>
+          <p class="project-tools">HTML <span>·</span> CSS <span>·</span> JavaScript</p>
+        </article>
+        <article class="card project portfolio-project">
+          <div class="project-art art-video" role="img" aria-label="Abstract video editing preview with timeline and play controls">
+            <span class="art-window"><span class="art-play" aria-hidden="true"></span><span class="art-caption">STORY IN MOTION</span></span>
+            <span class="timeline" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+          <span class="project-category">Video Editing</span>
+          <h3>Short-form Video Content</h3>
+          <p class="muted">Creative short-form video edits focused on engaging pacing, clear storytelling, and polished visuals.</p>
+          <p class="project-tools">CapCut <span>·</span> Video Editing</p>
+        </article>
+        <article class="card project portfolio-project">
+          <div class="project-art art-design" role="img" aria-label="Abstract email campaign and graphic design preview">
+            <span class="design-sheet"><i></i><b>MAKE<br>IT MATTER</b><small>CREATIVE CAMPAIGN</small><span class="design-orb"></span></span>
+          </div>
+          <span class="project-category">Graphic Design</span>
+          <h3>Email &amp; Digital Graphics</h3>
+          <p class="muted">Digital graphics and email campaign materials designed to communicate ideas with a clean, cohesive visual style.</p>
+          <p class="project-tools">Photoshop <span>·</span> Canva</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GET IN TOUCH ================= -->
+  <section id="contact">
+    <div class="container">
+      <h2>Get in Touch</h2>
+      <div class="contact">
+        <form id="form" class="card">
+          <p class="muted">Have a project in mind or just want to chat? Feel free to reach out!</p>
+          <label>Name<input name="user_name" required></label>
+          <label>Email<input name="user_email" type="email" required></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn" type="submit">Send Message</button>
+          <p id="note" class="muted" aria-live="polite"></p>
+        </form>
+        <div class="card">
+          <h3>Find Me Here</h3>
+          <!-- Keep this at barangay level for privacy on a public portfolio. -->
+          <iframe src="https://maps.google.com/maps?q=Damilag%2C%20Manolo%20Fortich%2C%20Bukidnon%2C%20Philippines&amp;output=embed" loading="lazy" title="Map of Damilag, Manolo Fortich, Bukidnon"></iframe>
+          <p>You can also find me on:</p>
+          <p class="social">
+            <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> ROVIC L. MAISLIM. All rights reserved.</p>
+      <div class="footlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#interests">Interests &amp; Goals</a><a href="#projects">Projects &amp; Achievements</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></div>
+    </div>
+  </footer>
+</body>
+</html>
