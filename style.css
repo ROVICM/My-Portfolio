@@ -28,11 +28,14 @@ nav a:hover, nav a.active, .footlinks a:hover { color:var(--accent); }
 #theme:hover .theme-icon { transform:rotate(18deg) scale(1.16); filter:drop-shadow(0 0 6px color-mix(in srgb,currentColor 45%,transparent)); }
 #theme:focus-visible { outline:3px solid color-mix(in srgb,var(--accent-2) 70%,transparent); outline-offset:3px; }
 #menu { display:none; align-items:center; justify-content:center; width:42px; height:42px; padding:0; border:0; background:transparent; }
-.menu-lines { display:flex; flex-direction:column; justify-content:center; gap:5px; width:24px; height:24px; color:var(--text); transform:rotate(0deg); transition:transform .3s ease,color .2s ease; }
+.menu-lines { display:flex; flex-direction:column; justify-content:center; gap:5px; width:24px; height:24px; color:var(--text); transform:rotate(0deg); transition:transform .45s ease,color .2s ease; }
 .menu-lines span { display:block; width:100%; height:2px; border-radius:2px; background:currentColor; box-shadow:0 2px 5px color-mix(in srgb,var(--text) 28%,transparent); transition:transform .3s ease,opacity .2s ease,box-shadow .2s ease; }
 #menu:hover .menu-lines { color:var(--accent); }
 #menu:hover .menu-lines span { box-shadow:0 0 8px color-mix(in srgb,var(--accent) 65%,transparent); }
-#menu[aria-expanded="true"] .menu-lines { transform:rotate(90deg); }
+#menu[aria-expanded="true"] .menu-lines span:first-child { transform:translateY(7px) rotate(45deg); }
+#menu[aria-expanded="true"] .menu-lines span:nth-child(2) { opacity:0; transform:scaleX(0); }
+#menu[aria-expanded="true"] .menu-lines span:last-child { transform:translateY(-7px) rotate(-45deg); }
+#menu[aria-expanded="true"] .menu-lines { transform:rotate(360deg); }
 #menu:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:4px; }
 .hero { min-height:570px; display:grid; grid-template-columns:auto 1fr; gap:70px; align-items:center; padding-top:72px; padding-bottom:72px; position:relative; }
 .hero::after { content:"✳"; position:absolute; right:9%; top:17%; color:var(--accent-2); font-size:54px; animation:spin 18s linear infinite; opacity:.85; }

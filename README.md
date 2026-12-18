@@ -2,6 +2,8 @@
 
 A responsive personal portfolio for Rovic L. Maislim, an IT graduate interested in video editing, graphic design, AI-assisted creative tools, and web development.
 
+**Current version: 1.0.1**
+
 ## About the site
 
 The portfolio includes an introduction, skills, personal interests and professional goals, projects and achievements, educational background, experience, a project portfolio, and a contact form.
