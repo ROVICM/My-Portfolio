@@ -14,8 +14,16 @@ themeBtn.onclick = () => setTheme(!root.classList.contains("dark"));
 
 // Mobile menu
 const nav = document.querySelector("nav");
-document.getElementById("menu").onclick = () => nav.classList.toggle("open");
-nav.onclick = () => nav.classList.remove("open");
+const menuBtn = document.getElementById("menu");
+function setMenuOpen(open) {
+  nav.classList.toggle("open", open);
+  menuBtn.setAttribute("aria-expanded", String(open));
+  menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+}
+menuBtn.onclick = () => setMenuOpen(menuBtn.getAttribute("aria-expanded") !== "true");
+nav.onclick = event => {
+  if (event.target.closest("a")) setMenuOpen(false);
+};
 
 // Bring sections and skill bars into view as the page is explored.
 const revealObserver = new IntersectionObserver(entries => {
